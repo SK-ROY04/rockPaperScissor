@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(184, 105, 105);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: .5;
+}
+
+.container {
+    text-align: center;
+    background-color: #a6d7e0;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.choices {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.choice {
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.choice:hover {
+    transform: scale(1.1);
+}
+
+.choice img {
+    width: 100px;
+    height: 100px;
+}
+
+.result {
+    font-size: 1.5em;
+    font-weight: bold;
+}
